@@ -6,7 +6,7 @@ ANNEX I. FISHING ENTITIES
 
 2. Such fishing entity shall participate in the work of the Commission, including deci-sion-making, and shall comply with the obligations under this Convention. References thereto by the Commission or members of the Commission include, for the purposes of this Convention, such fishing entity as well as Contracting Parties.
 
-3. If a dispute concerning the interpretation or application of this Convention involving a fishing entity cannot be settled by agreement between the parties to the dispute, the dispute shall, at the request of either party to the dispute, be submitted to final and binding ar-bitration in accordance with the relevant rules of the Permanent Court of Arbitration.
+3. If a dispute concerning the interpretation or application of this Convention involving a fishing entity cannot be settled by agreement between the parties to the dispute, the dispute shall, at the request of either party to the dispute, be submitted to final and binding arbitration in accordance with the relevant rules of the Permanent Court of Arbitration.
 
 4. The provisions of this Annex relating to participation by fishing entities are solely for the purposes of this Convention.
 

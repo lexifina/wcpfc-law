@@ -40,7 +40,7 @@ Stocks,
 
 Recognizing that, under the 1982 Convention and the Agreement, coastal States and States fishing in the region shall cooperate with a view to ensuring conservation and promoting the objective of optimum utilization of highly migratory fish stocks throughout their range,
 
-Mindful that effective conservation and management measures require the application of the precautionary approach and the best scientific information available, Conscious of the need to avoid adverse impacts on the marine environment, preserve bio-diversity, maintain the integrity of marine ecosystems and minimize the risk of long-term or irreversible effects of fishing operations,
+Mindful that effective conservation and management measures require the application of the precautionary approach and the best scientific information available, Conscious of the need to avoid adverse impacts on the marine environment, preserve biodiversity, maintain the integrity of marine ecosystems and minimize the risk of long-term or irreversible effects of fishing operations,
 
 Recognizing the ecological and geographical vulnerability of the small island developing States, territories and possessions in the region, their economic and social dependence on highly migratory fish stocks, and their need for specific assistance, including financial, scientific and technological assistance, to allow them to participate effectively in the conservation, management and sustainable use of the highly migratory fish stocks, Further recognizing that smaller island developing States have unique needs which require special attention and consideration in the provision of financial, scientific and technological assistance,
 
