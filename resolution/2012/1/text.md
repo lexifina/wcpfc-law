@@ -36,7 +36,7 @@ Resolves in accordance to articles 5, 10, 12, and 13 of the Convention to:
 
 1. Take all measures which would be appropriate:
 
-i. To improve the communication between CCMs, CNMs, the WCPFC, SPC-OFP, ISC, scientific experts by enabling a continuous dialogue, for example, through the use of electronic discussion groups and tele-/video-conferencing;
+i. To improve the communication between CCMs, CNMs, the WCPFC, SPC-OFP, ISC, scientific experts by enabling a continuous dialogue, for example, through the use of electronic discussion groups and tele-/videoconferencing;
 
 ii. To improve the collection and submission of data to SPC-OFP and ISC, including on bycatches;
 
