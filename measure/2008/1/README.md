@@ -1,5 +1,6 @@
 # Conservation and Management for Bigeye and Yellowfin Tuna in the Western and Central Pacific Ocean
 
-CMM 2008-01 · 15 articles · <https://cmm.wcpfc.int/measure/cmm-2008-01>
+CMM 2008-01 · no longer in force · <https://cmm.wcpfc.int/measure/cmm-2008-01>
 
-In this record from 2009-02-10: day the measure took effect, from the Commission's register of measures.
+In force until 2013-02-04, as the source records it. Its text is not in this folder now. It is in the history:
+`python tools/on.py 2013-02-04 measure/2008/1`.
