@@ -31,3 +31,21 @@ Adopts, in accordance with the Article 10 of the WCPFC Convention that:
 5. The provisions of paragraph 2 shall not prejudice the legitimate rights and obligations under international law of those small island developing State Members and participating territories in the Convention Area whose current fishing activity for North Pacific swordfish is limited, but that have a real interest in, and history of, fishing for the species, that may wish to develop their own fisheries for North Pacific swordfish in the future.
 
 6. The provisions of paragraph 5 shall not provide a basis for an increase in fishing effort by fishing vessels owned or operated by interests outside such small island developing State Members or participating territories, unless such fishing is conducted in support of efforts by such Members and territories to develop their own domestic fisheries.
+
+Annex 1. Average annual fishing effort for 2008-2010 and annual fishing effort for subsequent years for fisheries taking North Pacific swordfish
+
+| | | 2008-2010 | | |
+
+Fishery | Year | Year | Year
+
+Average
+
+CCM | Area333 | (gear | | |
+
+Catch | No. of | Fishing | Catch | No. of | Fishing | Catch | No. of | Fishing | Catch | No. of | Fishing
+
+| | type)
+
+(t) | vessels | days434 | (t) | vessels | days | (t) | vessels | days | (t) | vessels | days
+
+333 If collective effort limits across the North Pacific Ocean, report the Area and North Pacific Ocean separately. 344 Fishing days shall be the total days of fishing (both targeting and bycatch). CCMs can consider the plural effort metrics in Annex 1 to this CMM in their entirety and in the case of fisheries that take NPS as bycatch, the metric of “fishing days” may not be appropriate for assessing the compliance with the effort control provision.
