@@ -1,0 +1,16 @@
+{
+ "corpus": "international/wcpfc/acts",
+ "path": "international/wcpfc/acts",
+ "name": "Western and Central Pacific Fisheries Commission",
+ "code": "INT-WCPF",
+ "language": "en",
+ "acts": 143,
+ "publisher": "Western and Central Pacific Fisheries Commission",
+ "coverage": "143 acts, 2004 to 2026: the Convention, conservation and management measures, resolutions and rules",
+ "history": "in-force",
+ "history_from": "2004-06-19",
+ "record_to": "2026-02-16",
+ "checked_on": "2026-12-14",
+ "record_note": "Each measure is given as adopted. A measure that a later one replaced ends on the day the Commission's register gives. Resolutions are not binding.",
+ "in_force_trailer": "In-force"
+}
