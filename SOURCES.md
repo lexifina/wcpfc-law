@@ -7,6 +7,6 @@
 
 | How the text was read | Acts |
 | --- | ---: |
-| text layer of the published PDF | 143 |
+| text layer of the published PDF | 149 |
 
 Each commit's `Source:` is the publisher's address for the act.
